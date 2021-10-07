@@ -74,11 +74,42 @@ Evaluations with users
 Include a list of who did what in the project. 
 
 * Yuang Zhang
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the file sharing function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about file sharing function.
+
+In the process of making the website prototype is mainly responsible for updating and completing ongoing documentations of work.
+
 * Yichuan Chen
+
+Team leader, actively organize team communication.
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the meeting reminder function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about meeting reminder function.
+
+In the process of making the website prototype is mainly responsible for coding the html and css files.
+
 * Jinghui Chao
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the work tracking function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about work tracking function.
+
+In the process of making the website prototype is mainly responsible for finishing the workflows of all functions and pages of high-fidelity prototype, conducting user testing about workflows of high-fidelity prototype.
+
 * Qicheng Chen
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the synchronous chat function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about synchronous chat function.
+
+In the process of making the website prototype is mainly responsible for coding the JavaScript files.
+
 * Xue Zhang
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the UI designs of low-fidelity prototype and medium-fidelity prototype, conducting user testing about UI designs.
+
+In the process of making the website prototype is mainly responsible for finishing the UI designs of all functions and pages of high-fidelity prototype, conducting user testing about UI designs of high-fidelity prototype.
+
 * Boyu Peng
+
+In the process of making the Adobe XD prototype is mainly responsible for implementing the asynchronous chat (discussion board) function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about asynchronous chat (discussion board) function.
+
+In the process of making the website prototype is mainly responsible for coding the JavaScript files.
 
 ## References
 
