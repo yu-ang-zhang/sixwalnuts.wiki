@@ -71,7 +71,6 @@ Evaluations with users
 
 ## Division of work
 
-Include a list of who did what in the project. 
 
 * Yuang Zhang
 
