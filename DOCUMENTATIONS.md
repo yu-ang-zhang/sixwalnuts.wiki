@@ -14,6 +14,9 @@ Promotional Material
 and instructions for how to deploy and use it, including any login credentials
 
 ### Adobe XD Prototype
+
+Users can play the Adobe XD prototype by clicking corresponding title.
+
 - Low-Fidelity Prototype
   
 for low-fidelity prototype we used Miro as the design tool
@@ -31,6 +34,9 @@ we designed the medium-fidelity prototype by using Adobe XD
 we finished the high-fidelity prototype by using Adobe XD
 
 ### Functional(website) Prototype
+
+Users can play the website prototype by downloading the codes and opening index.html in browser.
+
 - inspiration
 
 These two websites have provided us with a lot of inspiration and help in the process of designing and building core functions.
@@ -45,6 +51,7 @@ The core function of TEAMUP is work tracking and management. In our design it is
 
 - other functions
 
+The other functions including file sharing, synchronous chat, discussion board and meeting reminder are implemented by Adobe XD prototype. In the website we only built their non-functional pages.
 
 ## Summary
 
@@ -52,16 +59,32 @@ what is the problem/opportunity space and how did you address it
 
 Our problem/opportunity is improving the efficiency of online teamwork. 
 
-By analyzing the suggestions received in the first standup nd combining with our own experience, we believe that efficiency should be improved from the following aspects：
+By analyzing the research conducted and our own experience about online teamwork, we believe that online teamwork efficiency can be improved from the following aspects：
 
-> Information Sharing
+- Synchronous information sharing
+- Timely question solving
+- Positive communication
 
+Then we designed and built the following functions for our project:
 
+- Synchronous information sharing
+  - synchronous chat 
+  - file information
+  - work tracking and management
+
+- Timely question solving
+  - discussion board
+
+- Positive communication
+  - meeting reminder
+  - work tracking and management
 
 ## Process
 
 how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 Mention any limitations and relevant theory.
+
+In order to make our project helpful and useful, we conduct user testing for all features and UI designs at each stage, and after receiving useful feedback, we make changes and improvements in the next stage of design.
 
 Evaluations with users
 - low-fidelity user testing
@@ -70,7 +93,6 @@ Evaluations with users
 
 
 ## Division of work
-
 
 * Yuang Zhang
 
