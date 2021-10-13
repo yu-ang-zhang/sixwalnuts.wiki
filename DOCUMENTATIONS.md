@@ -11,27 +11,25 @@ Promotional Material
 
 ## Prototyping
 
-and instructions for how to deploy and use it, including any login credentials
-
 ### Adobe XD Prototype
 
 Users can play the Adobe XD prototype by clicking corresponding title.
 
 - Low-Fidelity Prototype
   
-for low-fidelity prototype we used Miro as the design tool
+    for low-fidelity prototype we used Miro as the design tool
 
 <a href="https://ibb.co/Lp647p4"><img src="https://i.ibb.co/nkfhJkh/low.png" alt="low" border="0" /></a>
 
 - [Medium-Fidelity Prototype](https://xd.adobe.com/view/62b563e8-1ecc-4bdc-a9c5-4f8e6f008088-37e6/?fullscreen)
 
-we designed the medium-fidelity prototype by using Adobe XD
+    we designed the medium-fidelity prototype by using Adobe XD
 
 <a href="https://ibb.co/pKMv5px"><img src="https://i.ibb.co/LgczHf8/m.png" alt="m" border="0" /></a>
 
 - High-Fidelity Prototype
 
-we finished the high-fidelity prototype by using Adobe XD
+    we finished the high-fidelity prototype by using Adobe XD
 
 ### Functional(website) Prototype
 
@@ -39,7 +37,7 @@ Users can play the website prototype by downloading the codes and opening index.
 
 - inspiration
 
-These two websites have provided us with a lot of inspiration and help in the process of designing and building core functions.
+    These two websites have provided us with a lot of inspiration and help in the process of designing and building core functions.
 
 > [Trello](https://trello.com/en)
 
@@ -47,11 +45,11 @@ These two websites have provided us with a lot of inspiration and help in the pr
 
 - core function
 
-The core function of TEAMUP is work tracking and management. In our design it is customized for students and teachers who take online education.
+    The core function of TEAMUP is work tracking and management. In our design it is customized for students and teachers who take online education.
 
 - other functions
 
-The other functions including file sharing, synchronous chat, discussion board and meeting reminder are implemented by Adobe XD prototype. In the website we only built their non-functional pages.
+    The other functions including file sharing, synchronous chat, discussion board and meeting reminder are implemented by Adobe XD prototype. In the         website we only built their non-functional pages.
 
 ## Summary
 
@@ -88,49 +86,88 @@ In order to make our project helpful and useful, we conduct user testing for all
 
 Evaluations with users
 - low-fidelity user testing
-- medium-fidelity user testing
-- high-fidelity user testing
+  > process
 
+<a href="https://ibb.co/SVDBZJz"><img src="https://i.ibb.co/DwPQjLZ/ltp.png" alt="ltp" border="0"></a>
+
+  > script
+
+<a href="https://ibb.co/3zTGSGb"><img src="https://i.ibb.co/C2wNVNy/lts.png" alt="lts" border="0"></a>
+
+  > interview
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cbw2Hzj/lti.png" alt="lti" border="0"></a>
+
+- medium-fidelity user testing
+  > process
+
+<a href="https://ibb.co/cNYp5cJ"><img src="https://i.ibb.co/gD4X1My/mtp.png" alt="mtp" border="0"></a>
+
+  > script
+
+<a href="https://ibb.co/DzZdgzH"><img src="https://i.ibb.co/pbSqrbB/mts.png" alt="mts" border="0"></a>
+
+  > interview
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KXX0gPs/mti.png" alt="mti" border="0"></a>
+
+
+- high-fidelity user testing
+  > process
+
+<a href="https://ibb.co/brJ6mhS"><img src="https://i.ibb.co/gDVr915/htp.png" alt="htp" border="0"></a>
+
+  > script
+
+<a href="https://ibb.co/dL92WW7"><img src="https://i.ibb.co/ZYs8LLN/hts.png" alt="hts" border="0"></a>
+
+  > interview
+
+<a href="https://ibb.co/Xj8ppZp"><img src="https://i.ibb.co/Cm2vv5v/hti.png" alt="hti" border="0"></a>
+
+  > questionnaire
+
+<a href="https://ibb.co/zsvXmb2"><img src="https://i.ibb.co/dBYPf6p/htq.png" alt="htq" border="0"></a>
 
 ## Division of work
 
 * Yuang Zhang
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the file sharing function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about file sharing function.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the file sharing function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about file sharing function.
 
-In the process of making the website prototype is mainly responsible for updating and completing ongoing documentations of work.
+    In the process of making the website prototype is mainly responsible for updating and completing ongoing documentations of work.
 
 * Yichuan Chen
 
-Team leader, actively organize team communication.
+    Team leader, actively organize team communication.
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the meeting reminder function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about meeting reminder function.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the meeting reminder function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about meeting reminder function.
 
-In the process of making the website prototype is mainly responsible for coding the html and css files.
+    In the process of making the website prototype is mainly responsible for coding the html and css files.
 
 * Jinghui Chao
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the work tracking function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about work tracking function.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the work tracking function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about work tracking function.
 
-In the process of making the website prototype is mainly responsible for finishing the workflows of all functions and pages of high-fidelity prototype, conducting user testing about workflows of high-fidelity prototype.
+    In the process of making the website prototype is mainly responsible for finishing the workflows of all functions and pages of high-fidelity prototype, conducting user testing about workflows of high-fidelity prototype.
 
 * Qicheng Chen
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the synchronous chat function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about synchronous chat function.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the synchronous chat function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about synchronous chat function.
 
-In the process of making the website prototype is mainly responsible for coding the JavaScript files.
+    In the process of making the website prototype is mainly responsible for coding the JavaScript files.
 
 * Xue Zhang
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the UI designs of low-fidelity prototype and medium-fidelity prototype, conducting user testing about UI designs.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the UI designs of low-fidelity prototype and medium-fidelity prototype, conducting user testing about UI designs.
 
-In the process of making the website prototype is mainly responsible for finishing the UI designs of all functions and pages of high-fidelity prototype, conducting user testing about UI designs of high-fidelity prototype.
+    In the process of making the website prototype is mainly responsible for finishing the UI designs of all functions and pages of high-fidelity prototype, conducting user testing about UI designs of high-fidelity prototype.
 
 * Boyu Peng
 
-In the process of making the Adobe XD prototype is mainly responsible for implementing the asynchronous chat (discussion board) function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about asynchronous chat (discussion board) function.
+    In the process of making the Adobe XD prototype is mainly responsible for implementing the asynchronous chat (discussion board) function of low-fidelity prototype and medium-fidelity prototype, conducting user testing about asynchronous chat (discussion board) function.
 
-In the process of making the website prototype is mainly responsible for coding the JavaScript files.
+    In the process of making the website prototype is mainly responsible for coding the JavaScript files.
 
 ## References
 
