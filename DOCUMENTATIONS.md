@@ -116,6 +116,14 @@ Evaluations with users
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cbw2Hzj/lti.png" alt="lti" border="0"></a>
 
+  > interview result summary
+
+<a href="https://ibb.co/VpyJzRC"><img src="https://i.ibb.co/S7T5Mbm/lrs.png" alt="lrs" border="0" /></a>
+
+  > conclusion
+
+
+
 - medium-fidelity user testing
   > process
 
@@ -128,6 +136,12 @@ Evaluations with users
   > interview
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KXX0gPs/mti.png" alt="mti" border="0"></a>
+
+  > interview result summary
+
+<a href="https://ibb.co/vLzVWSY"><img src="https://i.ibb.co/XFJjPq8/mrs.png" alt="mrs" border="0" /></a>
+
+  > conclusion
 
 
 - high-fidelity user testing
@@ -143,6 +157,11 @@ Evaluations with users
 
 <a href="https://ibb.co/Xj8ppZp"><img src="https://i.ibb.co/Cm2vv5v/hti.png" alt="hti" border="0"></a>
 
+  > interview result summary
+
+<a href="https://ibb.co/5RCmjbc"><img src="https://i.ibb.co/FDc2YR7/hrs1.png" alt="hrs1" border="0" /></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/2dGGTGT/hrs2.png" alt="hrs2" border="0" /></a>
+
   > questionnaire
 
 <a href="https://ibb.co/zsvXmb2"><img src="https://i.ibb.co/dBYPf6p/htq.png" alt="htq" border="0"></a>
@@ -154,6 +173,9 @@ Evaluations with users
   > questionnaire results of workflow
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/R7GwJTJ/wfqr.png" alt="wfqr" border="0"></a>
+
+  > conclusion
+
 
 ## Division of work
 
