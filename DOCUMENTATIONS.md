@@ -51,6 +51,29 @@ Users can play the website prototype by downloading the codes and opening index.
 
     The other functions including file sharing, synchronous chat, discussion board and meeting reminder are implemented by Adobe XD prototype. In the         website we only built their non-functional pages.
 
+## Stand-ups
+
+The record and outcomes of each stand-up 
+meeting should be documented in the WIKI to capture the state and future directions of the 
+project at that point in time
+
+- week 8 stand-up
+
+During the stand-up in week8, we discussed about the findings from low-fidelity prototype user testing and medium-fidelity prototype user testing, set of experience requirements for our design opportunity, as well as our low-fidelity and medium-fidelity prototypes.
+
+Some feedbacks were really helpful and useful, the most important one was we should breakdown the meaning of efficiency into specific tasks, and in this way we can determine the core function more easily.
+
+In the future we will redo the medium-fidelity prototype user testing and focus on the how user finish real tasks by using our prototype, and for high-fidelity prototype user testing we may have a questionnaire to collect quantitative data.
+
+- week 10 stand-up
+
+During the stand-up in week8, we discussed about the findings from medium-fidelity prototype user testing and high-fidelity prototype user testing, refined requirements for our concept and what we have done for the functional prototype.
+
+Some feedbacks were really helpful and useful, the most important one was we should focus on the functional prototype from right now, and the non-functional prototype is a support for the functional prototype.
+
+In the future we will improve the non-function prototype by analyzing the feedbacks from high-fidelity prototype user testing, and then finish the functional prototype.
+
+
 ## Summary
 
 what is the problem/opportunity space and how did you address it
