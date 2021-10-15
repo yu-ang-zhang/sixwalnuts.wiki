@@ -76,8 +76,6 @@ In the future we will improve the non-function prototype by analyzing the feedba
 
 ## Summary
 
-what is the problem/opportunity space and how did you address it
-
 Our problem/opportunity is improving the efficiency of online teamwork. 
 
 By analyzing the research conducted and our own experience about online teamwork, we believe that online teamwork efficiency can be improved from the following aspects：
@@ -101,9 +99,6 @@ Then we designed and built the following functions for our project:
   - work tracking and management
 
 ## Process
-
-how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
-Mention any limitations and relevant theory.
 
 In order to make our project helpful and useful, we conduct user testing for all features and UI designs at each stage, and after receiving useful feedback, we make changes and improvements in the next stage of design.
 
