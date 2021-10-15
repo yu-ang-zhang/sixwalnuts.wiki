@@ -122,7 +122,7 @@ Evaluations with users
 
   > conclusion
 
-
+<a href="https://ibb.co/5YNrQDj"><img src="https://i.ibb.co/JxfvYLp/lpc.png" alt="lpc" border="0" /></a>
 
 - medium-fidelity user testing
   > process
@@ -143,6 +143,7 @@ Evaluations with users
 
   > conclusion
 
+<a href="https://ibb.co/4MBQ33Z"><img src="https://i.ibb.co/nfhWtts/mpc.png" alt="mpc" border="0" /></a>
 
 - high-fidelity user testing
   > process
@@ -176,6 +177,7 @@ Evaluations with users
 
   > conclusion
 
+<a href="https://ibb.co/xF2Nwzv"><img src="https://i.ibb.co/rdQVq5P/hpc.png" alt="hpc" border="0" /></a>
 
 ## Division of work
 
