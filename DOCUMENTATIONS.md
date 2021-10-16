@@ -21,7 +21,14 @@ Users can play the Adobe XD prototype by clicking corresponding title.
 
 <a href="https://ibb.co/Lp647p4"><img src="https://i.ibb.co/nkfhJkh/low.png" alt="low" border="0" /></a>
 
-- [Medium-Fidelity Prototype](https://xd.adobe.com/view/62b563e8-1ecc-4bdc-a9c5-4f8e6f008088-37e6/?fullscreen)
+- [Medium-Fidelity Prototype - file sharing](https://xd.adobe.com/view/62b563e8-1ecc-4bdc-a9c5-4f8e6f008088-37e6/?fullscreen)
+
+- [Medium-Fidelity Prototype - work tracking](https://xd.adobe.com/view/5f70794b-15ea-4aa1-981b-6818d613dfde-0a23/)
+
+- [Medium-Fidelity Prototype - meeting reminder](https://xd.adobe.com/view/03fb6486-cd8f-4dbd-bb0f-dba0469faab8-56a8/)
+
+- [Medium-Fidelity Prototype - chat & discussion board](https://xd.adobe.com/view/b067239e-1f30-4ba2-b060-0176259b72e4-e534/)
+
 
     we designed the medium-fidelity prototype by using Adobe XD
 
