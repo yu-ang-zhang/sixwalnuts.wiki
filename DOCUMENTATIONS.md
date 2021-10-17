@@ -196,6 +196,14 @@ Evaluations with users
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/R7GwJTJ/wfqr.png" alt="wfqr" border="0"></a>
 
+  > tasks
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZLQBzmX/hpt.png" alt="hpt" border="0"></a>
+
+  > tasks result
+
+<a href="https://ibb.co/LxqBmxw"><img src="https://i.ibb.co/8rRGqr3/htr.png" alt="htr" border="0"></a>
+
   > conclusion
 
 <a href="https://ibb.co/xF2Nwzv"><img src="https://i.ibb.co/rdQVq5P/hpc.png" alt="hpc" border="0" /></a>
