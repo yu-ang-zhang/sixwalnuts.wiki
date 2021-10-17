@@ -83,7 +83,15 @@ In the future we will improve the non-function prototype by analyzing the feedba
 
 ## Summary
 
-Our problem/opportunity is improving the efficiency of online teamwork. 
+ - Background
+
+Teamwork is an inevitable part of every student's academic life. While once offline face-to-face communication and cooperation was the main way of teamwork, in recent years, due to the explosion of covid-19, online teamwork has become the mainstream lifestyle of today's students along with online education. The advantage of online teamwork is that the group only needs to complete the tasks through the Internet, avoiding the risk of covid-19 infection when communicating face-to-face, while the group's schedule can also be more free. However, in recent years of online teamwork experience, we found that in order to complete a task, we need to open multiple software or web pages, and different group members have different habits, so we often install multiple software, but all for online meeting.
+ 
+We had similar complaints from our group members, so we came up with the idea of building this project. TEAMUP is a website that integrates some of the most common features we use for online group collaboration: chat, discussion board, file sharing, work tracking and meeting By integrating these features into one website, we have reduced the number of software installations and websites that need to be opened, thus increasing the efficiency of online teamwork.
+
+ - Concept
+
+Our goal is improving the efficiency of online teamwork. 
 
 By analyzing the research conducted and our own experience about online teamwork, we believe that online teamwork efficiency can be improved from the following aspects：
 
