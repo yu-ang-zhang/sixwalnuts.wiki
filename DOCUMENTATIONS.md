@@ -52,17 +52,15 @@ Users can play the website prototype by downloading the codes and opening index.
 
 - core function
 
-    The core function of TEAMUP is work tracking and management. In our design it is customized for students and teachers who take online education.
+    The core function of TEAMUP is work tracking and management. In our design it is customized for students and teachers who take online education, and by analyzing the results from prototype user testing, we simplified this function.
+
+<a href="https://ibb.co/7t0yQkw"><img src="https://i.ibb.co/QvxmkD2/working-track.png" alt="working-track" border="0"></a>
 
 - other functions
 
     The other functions including file sharing, synchronous chat, discussion board and meeting reminder are implemented by Adobe XD prototype. In the         website we only built their non-functional pages.
 
 ## Stand-ups
-
-The record and outcomes of each stand-up 
-meeting should be documented in the WIKI to capture the state and future directions of the 
-project at that point in time
 
 - week 8 stand-up
 
