@@ -38,6 +38,30 @@ Users can play the Adobe XD prototype by clicking corresponding title.
 
     we finished the high-fidelity prototype by using Adobe XD
 
+ > homepage
+
+<a href="https://ibb.co/d5KZ7Q9"><img src="https://i.ibb.co/878kXj3/home.png" alt="home" border="0" /></a>
+
+ > chat
+
+<a href="https://ibb.co/fqF2QDs"><img src="https://i.ibb.co/5G462KP/chat.png" alt="chat" border="0" /></a>
+
+ > file sharing
+
+<a href="https://ibb.co/TrjvMDv"><img src="https://i.ibb.co/XV02xf2/file.png" alt="file" border="0" /></a>
+
+ > log in
+
+<a href="https://ibb.co/Vx11mR3"><img src="https://i.ibb.co/sCffHnt/login.png" alt="login" border="0" /></a>
+
+ > meeting reminder
+
+<a href="https://ibb.co/9VZxcGt"><img src="https://i.ibb.co/mXNnbS8/reminder.png" alt="reminder" border="0" /></a>
+
+ > work tracking
+
+<a href="https://ibb.co/Thw0YQx"><img src="https://i.ibb.co/HgKPBcf/work.png" alt="work" border="0" /></a>
+
 ### Functional(website) Prototype
 
 Users can play the website prototype by downloading the codes and opening index.html in browser.
@@ -250,3 +274,14 @@ Evaluations with users
 
 ## References
 
+ > vertical nav bar
+
+How to Create the Side Navigation Bar Using HTML and CSS | Vertical Navigation Bar. (2019). Youtube. https://www.youtube.com/watch?v=YesSVqjcDts
+
+ > work tracking function
+
+jQuery Trello Board Example. (2016). Github. https://github.com/zhaff/jquery-trello-board-example
+
+ > illustrations in high-fidelity prototype
+
+Adventure Illustrations. (2019). [Illusration]. https://www.pixeltrue.com/free-packs/adventure-illustrations
